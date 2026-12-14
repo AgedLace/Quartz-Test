@@ -1,4 +1,7 @@
 ---
+title: G1818-exapataó
+tags:
+  - Greek/G1818-exapataó
 ---
 ## Lexical Summary
 
